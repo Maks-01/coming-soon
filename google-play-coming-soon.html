@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BlitzMode — Google Play Coming Soon</title>
+  <meta name="description" content="BlitzMode for Android is coming soon." />
+
+  <style>
+    :root {
+      --bg:#06101f;
+      --bg2:#0b1830;
+      --card:rgba(255,255,255,0.06);
+      --border:rgba(255,255,255,0.14);
+      --text:#f5f7fb;
+      --muted:rgba(245,247,251,0.72);
+      --accent:#58c8ff;
+      --accent2:#7ae6ff;
+      --shadow:0 20px 80px rgba(0,0,0,0.45);
+      --radius:28px;
+    }
+
+    *{box-sizing:border-box}
+
+    html,body{
+      margin:0;
+      padding:0;
+      min-height:100%;
+      font-family:Inter,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+      color:var(--text);
+      background:
+        radial-gradient(circle at 20% 20%,rgba(88,200,255,0.16),transparent 30%),
+        radial-gradient(circle at 80% 30%,rgba(122,230,255,0.12),transparent 30%),
+        linear-gradient(180deg,var(--bg2),var(--bg));
+    }
+
+    body{
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding:24px;
+    }
+
+    .glow{
+      position:fixed;
+      inset:0;
+      pointer-events:none;
+      background:radial-gradient(circle at center,rgba(88,200,255,0.08),transparent 35%);
+      filter:blur(40px);
+    }
+
+    .card{
+      width:100%;
+      max-width:760px;
+      background:linear-gradient(
+        180deg,
+        rgba(255,255,255,0.07),
+        rgba(255,255,255,0.04)
+      );
+      border:1px solid var(--border);
+      border-radius:var(--radius);
+      box-shadow:var(--shadow);
+      backdrop-filter:blur(16px);
+      overflow:hidden;
+    }
+
+    .inner{
+      padding:40px 28px;
+    }
+
+    .brand{
+      display:flex;
+      align-items:center;
+      gap:14px;
+      margin-bottom:28px;
+    }
+
+    .logo{
+      width:54px;
+      height:54px;
+      border-radius:50%;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      font-size:26px;
+      border:1px solid rgba(88,200,255,0.25);
+      background:
+        radial-gradient(circle at center,rgba(88,200,255,0.18),rgba(88,200,255,0.04));
+      box-shadow:
+        0 0 30px rgba(88,200,255,0.25),
+        inset 0 0 18px rgba(88,200,255,0.1);
+    }
+
+    .brand-name{
+      font-weight:700;
+      font-size:24px;
+    }
+
+    .badge{
+      background:var(--accent);
+      color:var(--bg);
+      display:inline-block;
+      padding:6px 14px;
+      border-radius:12px;
+      font-weight:600;
+      font-size:14px;
+      margin-bottom:24px;
+    }
+
+    h1{
+      font-weight:900;
+      font-size:48px;
+      line-height:1.1;
+      margin:0 0 24px;
+    }
+
+    p{
+      font-size:18px;
+      line-height:1.6;
+      margin:0 0 16px;
+      max-width:520px;
+      color:var(--muted);
+    }
+
+    .highlight{
+      color:var(--text);
+      font-weight:600;
+    }
+
+    .actions{
+      margin-top:32px;
+      display:flex;
+      gap:16px;
+      flex-wrap:wrap;
+    }
+
+    .button{
+      display:inline-block;
+      text-decoration:none;
+      padding:14px 24px;
+      border-radius:24px;
+      font-weight:600;
+      font-size:16px;
+      transition:all .25s ease;
+    }
+
+    .primary{
+      background:var(--accent);
+      color:var(--bg);
+    }
+
+    .primary:hover{
+      background:var(--accent2);
+    }
+
+    .secondary{
+      border:1px solid var(--accent);
+      color:var(--accent);
+    }
+
+    .secondary:hover{
+      background:var(--accent);
+      color:var(--bg);
+    }
+
+    .footer{
+      margin-top:48px;
+      font-size:14px;
+      color:var(--muted);
+      line-height:1.5;
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="glow"></div>
+
+<main class="card">
+  <div class="inner">
+
+    <div class="brand">
+      <div class="logo">🧠</div>
+      <div class="brand-name">BlitzMode</div>
+    </div>
+
+    <div class="badge">Android Release Update</div>
+
+    <h1>Download on Google Play<br>coming soon</h1>
+
+    <p class="highlight">
+      Thank you for your interest in downloading our app.
+    </p>
+
+    <p>
+      The <span class="highlight">BlitzMode Android version</span> will be available soon.
+      We are currently working to release it on Google Play with the highest quality possible.
+    </p>
+
+    <p>
+      Thank you for your support.
+    </p>
+
+    <div class="actions">
+      <a class="button primary" href="https://blitzmodeapp.com/">Back to BlitzMode Website</a>
+      <a class="button secondary" href="mailto:support@blitzmodeapp.com">Contact the Team</a>
+    </div>
+
+    <div class="footer">
+      Sincerely,<br>
+      The BlitzMode Team
+    </div>
+
+  </div>
+</main>
+
+</body>
+</html>
